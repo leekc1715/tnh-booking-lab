@@ -3,6 +3,16 @@
   "rules": [
     {
       "tier": "high",
+      "paths": [".claude/settings.json", ".claude/agents/**", "CLAUDE.md"],
+      "why": "에이전트 설정·리뷰 기준"
+    },
+    {
+      "tier": "high",
+      "paths": ["api/src/patients/**", "api/src/auth/**"],
+      "why": "환자 개인정보·인증 경로(가상 팀 경로)"
+    },
+    {
+      "tier": "high",
       "paths": [
         "api/src/prescriptions/**",
         "api/src/billing/**",

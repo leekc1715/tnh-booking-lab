@@ -1,8 +1,13 @@
 # 위험도 높음 경로: 여기 적힌 사람의 승인 없이는 머지되지 않게 브랜치 보호에서 「Require review from Code Owners」를 켠다.
-# 실습: @your-github-id 를 자기(또는 조원) GitHub 아이디로 바꾼다.
-/api/src/prescriptions/ @your-github-id
-/api/src/billing/ @your-github-id
-/.github/ @your-github-id
-/.claude/hooks/ @your-github-id
-/scripts/risk-tier.mjs @your-github-id
-/scripts/glob.mjs @your-github-id
+/api/src/prescriptions/ @leekc1715
+/api/src/billing/ @leekc1715
+/.github/ @leekc1715
+/.claude/hooks/ @leekc1715
+/scripts/risk-tier.mjs @leekc1715
+/scripts/glob.mjs @leekc1715
+# 실습 1에서 high로 올린 경로 (risk-tiers.json과 같은 목록)
+/.claude/settings.json @leekc1715
+/.claude/agents/ @leekc1715
+/CLAUDE.md @leekc1715
+/api/src/patients/ @leekc1715
+/api/src/auth/ @leekc1715
